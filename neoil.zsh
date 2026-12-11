@@ -1,8 +1,8 @@
 # Neoil rainbow command-line theme for Zsh.
 
 HISTFILE=${HISTFILE:-$HOME/.zsh_history}
-HISTSIZE=${HISTSIZE:-10000}
-SAVEHIST=${SAVEHIST:-10000}
+HISTSIZE=10000
+SAVEHIST=10000
 setopt append_history
 bindkey $'\e[A' up-line-or-history
 bindkey $'\e[B' down-line-or-history
