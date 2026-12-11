@@ -43,3 +43,13 @@ export EDITOR=nano
 ```
 
 Add your own aliases, environment variables, and other Zsh settings there. Keep the theme file sourced from `~/.zshrc`; the theme file is sourced, not run as a separate executable, so `chmod` is unnecessary. Keep your existing `.zshrc` and do not replace it with a symlink to the project directory.
+
+## Switch back to Bash
+
+Bash is still available after making Zsh the default. To use Bash temporarily, run `bash`; when you run `exit` from that Bash session, you return to Zsh. To make Bash the default again for future Termux sessions, run:
+
+```sh
+chsh -s bash
+```
+
+Open a new Termux session to start in Bash again.
