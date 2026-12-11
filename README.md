@@ -4,7 +4,7 @@ A rainbow color theme for the command line you type into Zsh, designed for Termu
 
 ## Proof it works
 
-![Neoil Zsh theme running in Termux](https://github.com/user-attachments/assets/b043689e-e409-4eb5-8f70-0789d3803c3d)
+![Neoil Zsh theme running in Termux](docs/termux-proof.jpg)
 
 The screenshot shows the theme running in a Termux session.
 
