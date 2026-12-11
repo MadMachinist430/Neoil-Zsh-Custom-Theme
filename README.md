@@ -46,7 +46,7 @@ Add your own aliases, environment variables, and other Zsh settings there. Keep 
 
 ## Zsh command history
 
-When sourced, `neoil.zsh` saves Zsh history in `~/.zsh_history` and maps the up/down arrows to browse previous/next Zsh commands. It keeps up to 10,000 entries by default. This is Zsh's history; Bash has its own separate history when you switch to Bash.
+When sourced, `neoil.zsh` saves Zsh history in `~/.zsh_history` and maps the up/down arrows to browse previous/next Zsh commands. It keeps up to 10,000 entries by default. Change the `HISTSIZE` and `SAVEHIST` values in `neoil.zsh` if you want a different limit. This is Zsh's history; Bash has its own separate history when you switch to Bash.
 
 ## Switch back to Bash
 
