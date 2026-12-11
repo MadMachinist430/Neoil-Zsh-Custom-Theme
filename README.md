@@ -31,6 +31,15 @@ A rainbow color theme for the command line you type into Zsh, designed for Termu
    chsh -s zsh
    ```
 
-   Open a new Termux session to use the new default. To try it only in the current session, run `zsh` instead.
+   This is the one-time shell change needed for Zsh and the theme to load automatically in new Termux sessions. Open a new session afterward. To try Zsh only in the current session, run `zsh` instead.
 
-The theme file is sourced, not run as a separate executable, so `chmod` is unnecessary. Keep your existing `.zshrc` and add the `source` line; do not replace it with a symlink to the project directory. Once Zsh is the default, it loads `~/.zshrc` automatically at startup, which loads the theme.
+## Customize your Zsh setup
+
+`neoil.zsh` is a Zsh theme script, not a Bash script. It can be customized, and your other shell settings can live in `~/.zshrc` alongside the theme source line. For example:
+
+```zsh
+alias ll='ls -lah'
+export EDITOR=nano
+```
+
+Add your own aliases, environment variables, and other Zsh settings there. Keep the theme file sourced from `~/.zshrc`; the theme file is sourced, not run as a separate executable, so `chmod` is unnecessary. Keep your existing `.zshrc` and do not replace it with a symlink to the project directory.
