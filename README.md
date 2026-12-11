@@ -4,17 +4,20 @@ A rainbow color theme for the command line you type into Zsh, designed for Termu
 
 ## Install in Termux
 
-1. Install Zsh, Git, and Termux's shell-changing utility:
+1. Install Zsh, GitHub CLI, and Termux's shell-changing utility:
 
    ```sh
-   pkg install zsh git termux-auth
+   pkg install zsh git gh termux-auth
    ```
 
-2. Clone this private repository into `~/neoil` using your configured GitHub authentication:
+2. Sign in to GitHub from Termux, then clone this private repository:
 
    ```sh
-   git clone git@github.com:MadMachinist430/Neoil-Zsh-Custom-Theme.git "$HOME/neoil"
+   gh auth login --hostname github.com --git-protocol https --web
+   gh repo clone MadMachinist430/Neoil-Zsh-Custom-Theme "$HOME/neoil"
    ```
+
+   Follow the sign-in prompt in your browser. This avoids needing to set up a Git SSH key first.
 
 3. Add this line to the end of `~/.zshrc`:
 
