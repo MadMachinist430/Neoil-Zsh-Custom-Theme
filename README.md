@@ -44,6 +44,10 @@ export EDITOR=nano
 
 Add your own aliases, environment variables, and other Zsh settings there. Keep the theme file sourced from `~/.zshrc`; the theme file is sourced, not run as a separate executable, so `chmod` is unnecessary. Keep your existing `.zshrc` and do not replace it with a symlink to the project directory.
 
+## Zsh command history
+
+When sourced, `neoil.zsh` saves Zsh history in `~/.zsh_history` and maps the up/down arrows to browse previous/next Zsh commands. It keeps up to 10,000 entries by default. This is Zsh's history; Bash has its own separate history when you switch to Bash.
+
 ## Switch back to Bash
 
 Bash is still available after making Zsh the default. To use Bash temporarily, run `bash`; when you run `exit` from that Bash session, you return to Zsh. To make Bash the default again for future Termux sessions, run:
